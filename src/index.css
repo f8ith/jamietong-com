@@ -107,7 +107,7 @@
 }
 
 /*
-! tailwindcss v3.4.15 | MIT License | https://tailwindcss.com
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
 */
 
 /*
@@ -554,6 +554,18 @@ video {
   display: none;
 }
 
+.fixed {
+  position: fixed;
+}
+
+.bottom-4 {
+  bottom: 1rem;
+}
+
+.right-4 {
+  right: 1rem;
+}
+
 .ml-32 {
   margin-left: 8rem;
 }
@@ -562,16 +574,8 @@ video {
   margin-right: 12rem;
 }
 
-.mt-12 {
-  margin-top: 3rem;
-}
-
 .mt-16 {
   margin-top: 4rem;
-}
-
-.mt-4 {
-  margin-top: 1rem;
 }
 
 .mt-8 {
@@ -581,10 +585,6 @@ video {
 .w-\[max-content\] {
   width: -moz-max-content;
   width: max-content;
-}
-
-.w-full {
-  width: 100%;
 }
 
 .flex-col {
@@ -620,17 +620,13 @@ video {
   line-height: 1;
 }
 
-.text-base {
-  font-size: 1rem;
-  line-height: 1.5rem;
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
 }
 
 .font-bold {
   font-weight: 700;
-}
-
-.font-normal {
-  font-weight: 400;
 }
 
 .font-semibold {
@@ -644,12 +640,51 @@ video {
 
 html {
   font-size: 93%;
-  background: black;
+  background-color: #E6BF78;
   color: white;
   line-height: 1.8;
-  font-family: 'Roboto Mono', "游ゴシック", "ヒラギノ角ゴ Pro W3", "メイリオ", monospace, sans-serif;
+  font-family: "Hina Mincho", "Roboto Mono", "游ゴシック", "ヒラギノ角ゴ Pro W3", "メイリオ", monospace, sans-serif;
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
+}
+
+.glow-text {
+  /* Set text color (often white or light to contrast a dark background) */
+  color: #fff;
+  /* Choose a suitable font and size */
+  font-family: Helvetica, sans-serif;
+  font-size: 5rem;
+  text-align: center;
+  /* The core 'bloom' effect using text-shadow */
+  text-shadow:
+    /* Layer 1: inner glow */
+    0 0 10px #fff,
+    /* Layer 2: medium glow */
+    0 0 20px #0fa,
+    /* Layer 3: outer glow */
+    0 0 30px #0fa,
+    /* Layer 4: widespread glow */
+    0 0 40px #0fa;
+  animation: bloom-animation 2s ease-in-out infinite alternate;
+}
+
+@keyframes bloom-animation {
+  from {
+    text-shadow:
+      0 0 10px #fff,
+      0 0 20px #0fa,
+      0 0 30px #0fa,
+      0 0 40px #0fa;
+  }
+
+  to {
+    text-shadow:
+      0 0 20px #fff,
+      0 0 30px #0fa,
+      0 0 40px #0fa,
+      0 0 50px #0fa,
+      0 0 60px #0fa;
+  }
 }
 
 .before\:absolute::before {
@@ -678,16 +713,4 @@ html {
   content: var(--tw-content);
   --tw-bg-opacity: 1;
   background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
-}
-
-@media (min-width: 768px) {
-  .md\:w-4\/6 {
-    width: 66.666667%;
-  }
-}
-
-@media (min-width: 1024px) {
-  .lg\:w-3\/6 {
-    width: 50%;
-  }
 }
