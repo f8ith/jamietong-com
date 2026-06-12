@@ -1,26 +1,23 @@
 {
   "name": "jamietong-com",
-  "version": "1.0.0",
-  "description": "",
-  "main": "build/index.html",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "build:all": "pnpm build:pages && pnpm compile:css:prod",
-    "build:pages": "rm -rf build && mkdir -p build && cp -r ./src/*.html ./build/",
-    "serve:dev": "pnpm exec live-server src/",
-    "compile:css:prod": "NODE_ENV=production pnpm exec tailwindcss build -i ./src/app.css -o ./build/index.css",
-    "compile:css:dev": "pnpm exec tailwindcss build -i ./src/app.css -o ./src/index.css",
-    "watch": "watch 'pnpm compile:css:dev' ./src/"
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
-    "live-server": "^1.2.2",
-    "tailwindcss": "^3.4.15",
-    "watch": "^1.0.2"
+    "typescript": "~5.9.3",
+    "vite": "^8.0.1"
   },
   "dependencies": {
-    "lucide": "^1.3.0",
-    "simple-icons": "^16.14.0"
+    "@fontsource/hina-mincho": "^5.2.8",
+    "@fontsource/roboto-mono": "^5.2.8",
+    "@tailwindcss/vite": "^4.2.2",
+    "lucide": "^1.7.0",
+    "simple-icons": "^16.14.0",
+    "tailwindcss": "^4.2.2"
   }
 }

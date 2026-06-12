@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@import "@fontsource/roboto-mono/index.css"
+layer(utilities);
+@import "@fontsource/hina-mincho/index.css"
+layer(utilities);
+
+html {
+  font-size: 93%;
+  background-color: #E6BF78;
+  color: white;
+  line-height: 1.8;
+  font-family: "Roboto Mono", "游ゴシック", "ヒラギノ角ゴ Pro W3", "メイリオ", monospace, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
